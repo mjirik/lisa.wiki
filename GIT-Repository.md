@@ -1,6 +1,8 @@
 # Práce s GITem
 
+Základy práce s GITem:
 
+http://www.root.cz/clanky/git-config-commit-e-mail-a-browsing/
 
 
 
