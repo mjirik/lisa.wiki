@@ -10,6 +10,7 @@ http://sourceforge.net/projects/gitextensions/
 
 
 Kniha (v html i pdf) pojednává o gitu v českém překladu
+
 http://git-scm.com/book/cs
 
 
