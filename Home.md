@@ -1,4 +1,5 @@
 Welcome to the liver-surgery wiki!
 
-* [Git](GIT-Repository)
+* [Git](https://github.com/mjirik/liver-surgery/wiki/GIT-Repository)
 * [Examples](examples)
+* [Git 2](GIT-Repository)
