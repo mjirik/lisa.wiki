@@ -1,5 +1,5 @@
     """
-    pydicom is python used for load dicom data. Dicom overlay
+    pydicom is python module used for load dicom data. Dicom overlay
     is saved on (60xx,3000) bit after bit. Data are decoded and 
     each bit is stored as array element.
     """
