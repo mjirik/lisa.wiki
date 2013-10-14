@@ -29,10 +29,10 @@ Pokud někdo odstranil submodul a dělá vám to nepořádek v repozitáři, pro
 * Delete the relevant section from the .gitmodules file.
 * Delete the relevant section from .git/config.
 * Run git rm --cached path_to_submodule (no trailing slash).
-* Delete directory with subodule metadata: 
-    rm -rf  .git/modules/path_to_submodule
-* Delete the now untracked submodule files: 
-    rm -rf path_to_submodule
+* Delete directory with subodule metadata: `m -rf  .git/modules/path_to_submodule`
+
+* Delete the now untracked submodule files: `rm -rf path_to_submodule`
+
 
 
 http://stackoverflow.com/questions/1260748/how-do-i-remove-a-git-submodule
