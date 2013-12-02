@@ -21,6 +21,11 @@ Demo představující základní (i pokročilé) operace v GITu
 http://pcottle.github.com/learnGitBranching/?demo
 
 
+Pro zabezpečení komunikace (ve Windows) je po registraci potřeba provést změnu v nastavení svého účtu: Accounts settings -> SSH Keys -> Add SSH key a zde do pole "Key" vložit obsah souboru github_rsa.pub (otevřít v poznámkovém bloku) který je uložen v adresáři C:\Users\"název účtu"\.ssh
+Alternativní postup (Mac/Linux/Windows):
+https://help.github.com/articles/generating-ssh-keys#platform-all
+
+
 
 ## Odstranění submodulu
 
