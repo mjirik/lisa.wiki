@@ -1,4 +1,4 @@
-=Config file
+# Config file
 
 
 Graph-Cut parameters
