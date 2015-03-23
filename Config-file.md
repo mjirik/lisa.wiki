@@ -2,7 +2,7 @@ Graph-Cut parameters
 
     segparams: {}
     segparams: {"pairwise_alpha_per_mm2":30} 
-    segparams: {type: multiscale_gc, boundary_dilatation_distance: 2, block_size: 6, use_boundary_penalties: True, boundary_penalties_weight: 1 }
+    segparams: {method: multiscale_graphcut, boundary_dilatation_distance: 2, block_size: 6, use_boundary_penalties: True, boundary_penalties_weight: 1 }
 
 
 Model parameters
